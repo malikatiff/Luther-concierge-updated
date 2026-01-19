@@ -1,0 +1,105 @@
+import { Service, Vehicle } from '@/types';
+
+export const SERVICES: Service[] = [
+  {
+    id: 'airport',
+    name: 'Airport Transfers',
+    description: 'Seamless airport pickups and drop-offs with flight tracking and meet-and-greet service.',
+    features: [
+      'Flight tracking & monitoring',
+      'Meet & greet service',
+      'Luggage assistance',
+      'Complimentary wait time',
+    ],
+    icon: 'plane',
+  },
+  {
+    id: 'corporate',
+    name: 'Corporate Travel',
+    description: 'Executive transportation solutions for business professionals and corporate events.',
+    features: [
+      'Professional chauffeurs',
+      'Premium WiFi connectivity',
+      'Privacy partitions available',
+      'Expense reporting assistance',
+    ],
+    icon: 'briefcase',
+  },
+  {
+    id: 'events',
+    name: 'Special Events',
+    description: 'Arrive in style for weddings, galas, concerts, and other special occasions.',
+    features: [
+      'Red carpet service',
+      'Champagne & refreshments',
+      'Custom route planning',
+      'Photography coordination',
+    ],
+    icon: 'sparkles',
+  },
+  {
+    id: 'hourly',
+    name: 'Hourly Charters',
+    description: 'Flexible hourly service for meetings, shopping, or city tours with dedicated chauffeur.',
+    features: [
+      'Dedicated vehicle & driver',
+      'Flexible itinerary changes',
+      'Multiple stop capability',
+      'Minimum 3-hour booking',
+    ],
+    icon: 'clock',
+  },
+];
+
+export const VEHICLES: Vehicle[] = [
+  {
+    id: 'rolls-royce-phantom',
+    name: 'Rolls-Royce Phantom',
+    category: 'ULTRA LUXURY',
+    capacity: 3,
+    luggage: 2,
+    image: 'https://images.unsplash.com/photo-1631295868223-63265b40d9e4?w=1400&h=800&fit=crop&q=90',
+    amenities: ['Starlight headliner', 'Bespoke interior', 'Champagne cooler', 'Picnic tables'],
+    hourlyRate: 350,
+  },
+  {
+    id: 'mercedes-s-class',
+    name: 'Mercedes-Benz S-Class',
+    category: 'EXECUTIVE SEDAN',
+    capacity: 3,
+    luggage: 3,
+    image: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1400&h=800&fit=crop&q=90',
+    amenities: ['Leather interior', 'Climate control', 'Premium sound', 'WiFi connectivity'],
+    hourlyRate: 150,
+  },
+  {
+    id: 'cadillac-escalade',
+    name: 'Cadillac Escalade',
+    category: 'LUXURY SUV',
+    capacity: 6,
+    luggage: 4,
+    image: 'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=1400&h=800&fit=crop&q=90',
+    amenities: ['Spacious cabin', 'Entertainment system', 'Premium audio', 'Power liftgate'],
+    hourlyRate: 180,
+  },
+  {
+    id: 'bmw-7-series',
+    name: 'BMW 7-Series',
+    category: 'LUXURY SEDAN',
+    capacity: 3,
+    luggage: 3,
+    image: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1400&h=800&fit=crop&q=90',
+    amenities: ['Massaging seats', 'Ambient lighting', 'Executive lounge', 'WiFi hotspot'],
+    hourlyRate: 160,
+  },
+  {
+    id: 'range-rover',
+    name: 'Range Rover Autobiography',
+    category: 'LUXURY SUV',
+    capacity: 6,
+    luggage: 5,
+    image: 'https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=1400&h=800&fit=crop&q=90',
+    amenities: ['All-terrain capability', 'Panoramic roof', 'Premium leather', 'Meridian audio'],
+    hourlyRate: 200,
+  },
+];
